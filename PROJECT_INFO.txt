@@ -1,0 +1,5 @@
+Import Cost Manager - Premium Edition v4
+Company: Star Associated Traders
+Platform: Windows desktop
+Storage: Local SQLite + local JSON company profile
+Includes: main.py, requirements.txt, build_windows.bat, assets/
